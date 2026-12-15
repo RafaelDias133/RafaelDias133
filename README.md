@@ -11,7 +11,6 @@ Formado em  Engenharia de Software ,  No dia a dia investigo chamados até a cau
 
 - **Sustentação de sistemas:** análise de causa raiz de chamados em um ERP para agências de viagem, do relato do cliente até a correção.
 - **SQL Server:** consultas de diagnóstico, relatórios customizados e investigação de dados em produção.
-- **IA aplicada ao desenvolvimento:** uso de agentes de IA no Claude Code para diagnóstico, implementação e revisão.
 - **Formação:** Engenharia de Software na UniEvangélica, com projetos em C#, Java, Node.js, Flutter e T-SQL.
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
