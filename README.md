@@ -4,8 +4,7 @@
 
 <br/>
 
-Estudante de Engenharia de Software na UniEvangélica (7º período) e desenvolvedor na **Wooba**, onde atuo na sustentação e evolução de um sistema de gestão para agências de viagem. No dia a dia investigo chamados até a causa raiz, analisando regras de negócio, código **C#/.NET** e dados no **SQL Server**, e documento o diagnóstico e a correção para o time. Uso o Claude Code e agentes de IA para acelerar análises e o próprio desenvolvimento.
-
+Formado em  Engenharia de Software ,  No dia a dia investigo chamados até a causa raiz, analisando regras de negócio, código **C#/.NET** e dados no **SQL Server**, e documento o diagnóstico e a correção para o time. 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ### ⚡ Destaques
