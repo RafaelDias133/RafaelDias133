@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200" role="img" aria-label="Wallet API">
+<title>Wallet API</title>
+<defs>
+<radialGradient id="glow" cx="0.95" cy="0" r="0.9"><stop offset="0" stop-color="#34d399" stop-opacity="0.18"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+<linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#34d399" stop-opacity="0.55"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34d399" stop-opacity="0"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient>
+<style>
+.glow { animation: breathe 5s ease-in-out infinite; }
+@keyframes breathe { 50% { opacity: .45; } }
+.edge { stroke-dasharray: 120 1500; animation: edge 6s linear infinite; }
+@keyframes edge { from { stroke-dashoffset: 1620; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .edge { display: none; } }
+.sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+</style>
+</defs>
+<rect x="0.75" y="0.75" width="598.5" height="198.5" rx="16" fill="#0a0f0d" stroke="#1f2a26"/>
+<rect class="glow" x="0.75" y="0.75" width="598.5" height="198.5" rx="16" fill="url(#glow)"/>
+<rect class="edge" x="0.75" y="0.75" width="598.5" height="198.5" rx="16" fill="none" stroke="url(#beam)" stroke-width="1.5"/>
+<rect x="28" y="28" width="56" height="56" rx="14" fill="url(#tile)"/>
+<rect x="28.5" y="28.5" width="55" height="55" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity=".18"/>
+<text x="56" y="62" text-anchor="middle" class="mono" font-size="17" font-weight="700" fill="#0a0f0d">API</text>
+<text x="102" y="48" class="mono" font-size="11" letter-spacing="1.6" fill="#7b8a84">NODE.JS · TESTES · CI</text>
+<text x="102" y="76" class="sans" font-size="25" font-weight="700" letter-spacing="-.4" fill="#34d399">Wallet API</text>
+<line x1="28" y1="104" x2="572" y2="104" stroke="#1f2a26"/>
+<text x="28" y="132" class="sans" font-size="15" fill="#b4c0bb">API REST de carteira digital com conciliação bancária,</text>
+<text x="28" y="154" class="sans" font-size="15" fill="#b4c0bb">testes automatizados e pipeline de integração contínua.</text>
+<text x="572" y="182" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#34d399">Ver código →</text>
+</svg>
